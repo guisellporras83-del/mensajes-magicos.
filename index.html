@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Kawaii Zipper</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="root">
+      <!-- Contenedor principal -->
+      <div class="contenedor">
+
+        <!-- Título con corazones y animación -->
+        <h1 class="titulo">💖 MENSAJES MÁGICOS 💖</h1>
+
+        <!-- Subtítulo -->
+        <p class="subtitulo">Cifra y descifra con Belén 🌸</p>
+
+        <!-- Imagen de carga -->
+        <img src="image.png" alt="Imagen Kawaii" class="imagen">
+
+        <!-- Cuadro de mensaje -->
+        <div>
+          <input id="mensajeOriginal" type="text" placeholder="Escribe tu mensaje aquí" class="input-kawaii">
+        </div>
+
+        <div>
+          <input id="offset" type="number" placeholder="Offset" class="input-kawaii">
+        </div>
+
+        <div>
+          <textarea id="resultado" rows="6" readonly class="textarea-kawaii"></textarea>
+        </div>
+
+        <!-- Botones alineados y animados -->
+        <div class="botones">
+          <button id="cifrar" class="boton">Cifrar</button>
+          <button id="descifrar" class="boton">Descifrar</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="cipher.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>
